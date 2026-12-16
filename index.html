@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>goytomwerkey | Information Systems &amp; Software Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand-logo">
+        <span>goytomwerkey</span><span class="brand-accent">.dev</span>
+      </a>
+
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Toggle Navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav id="primaryNav" class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">CV / Summary</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="control-btn" type="button" title="Switch Theme">Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & About Section -->
+    <section class="hero" id="about">
+      <div class="container hero-center">
+        <div class="avatar-ring" aria-hidden="true">
+          <div class="avatar-core">
+            <img
+              src="profile.jpg"
+              alt="goytomwerkey"
+              class="profile-photo"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+            />
+            <span class="avatar-fallback" style="display:none;">GW</span>
+          </div>
+        </div>
+
+        <h1 class="hero-title">Hi, I'm goytomwerkey</h1>
+
+        <div class="role-line" aria-live="polite">
+          <span id="typedRole" class="typed-role">Information Systems Student</span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-bio">
+          I am a 3rd-year Information Systems student at the University of Gondar (Tewodros Campus).
+          I build web applications, app-packaged tools, games, and database-driven systems using
+          Visual Studio Code, Java NetBeans, MySQL, and Oracle with practical problem-solving.
+        </p>
+
+        <div class="social-row" aria-label="Quick Navigation &amp; Social Links">
+          <a href="https://github.com/gechcal" target="_blank" rel="noopener noreferrer" class="social-circle" title="GitHub (@gechcal)" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12 0.297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+          </a>
+          <a href="#projects" class="social-circle" title="Projects" aria-label="Jump to Projects">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+          </a>
+          <a href="#resume" class="social-circle" title="CV / Developer Summary" aria-label="Jump to CV Summary">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </a>
+          <a href="#contact" class="social-circle" title="Contact" aria-label="Jump to Contact">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#resume" class="btn btn-ghost">CV &amp; Profile Summary</a>
+          <button id="copyIntroBtn" type="button" class="btn btn-ghost">Copy Intro</button>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <strong>7</strong>
+            <span>Featured Builds</span>
+          </div>
+          <div class="metric-item">
+            <strong>4</strong>
+            <span>App / Tool Builds</span>
+          </div>
+          <div class="metric-item">
+            <strong>3</strong>
+            <span>Systems, Games &amp; Market</span>
+          </div>
+          <div class="metric-item">
+            <strong>2</strong>
+            <span>SQL Databases (MySQL &amp; Oracle)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Background Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">ACADEMIC &amp; BUILD PROFILE</span>
+          <h2>Education &amp; Developer Background</h2>
+          <p>Combining Information Systems coursework with hands-on software, app, game, and database projects.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <span class="timeline-badge">Current • 3rd Year</span>
+            <h3>B.Sc. in Information Systems</h3>
+            <p class="timeline-place">University of Gondar — Tewodros Campus</p>
+            <p>
+              Studying systems analysis and design, database management, data structures, networking,
+              and organizational information workflows while building practical applications.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-badge">App-Converted Tools</span>
+            <h3>Web Tools Packaged as Apps</h3>
+            <p class="timeline-place">EthioCalendar • Calculator • Digital Clock • Neon Racing Game</p>
+            <p>
+              Built interactive tools and games in Visual Studio Code and evolved them into
+              app-style experiences with responsive layouts and live hosted versions.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-badge">Systems &amp; Databases</span>
+            <h3>Information Systems &amp; Market Platforms</h3>
+            <p class="timeline-place">Local Market Price Information System • LudoFriends • HabeshaModer Market</p>
+            <p>
+              Developed structured information systems, turn-based game flow, and market
+              platforms backed by MySQL, Oracle, Java NetBeans, and VS Code workflows.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">TECHNICAL STACK</span>
+          <h2>Skills, IDEs &amp; Databases</h2>
+          <p>Core development environments, database systems, and engineering areas I work with.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-header">
+              <h4>Visual Studio Code</h4>
+              <span class="skill-tag">Primary IDE</span>
+            </div>
+            <p>Developing, debugging, and organizing web applications, app-converted utilities, interactive games, and Git repositories.</p>
+            <div class="meter"><span style="width: 92%;"></span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-header">
+              <h4>Java NetBeans</h4>
+              <span class="skill-tag">Java • Systems</span>
+            </div>
+            <p>Building structured Java applications, object-oriented components, and system modules including market price workflows.</p>
+            <div class="meter"><span style="width: 85%;"></span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-header">
+              <h4>MySQL</h4>
+              <span class="skill-tag">Relational DB</span>
+            </div>
+            <p>Designing relational tables, writing SQL queries, managing CRUD operations, and connecting systems to persistent data.</p>
+            <div class="meter"><span style="width: 88%;"></span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-header">
+              <h4>Oracle</h4>
+              <span class="skill-tag">Enterprise DB</span>
+            </div>
+            <p>Working with structured schemas, SQL queries, constraints, and enterprise database concepts for information systems.</p>
+            <div class="meter"><span style="width: 82%;"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-kicker">PORTFOLIO SHOWCASE</span>
+            <h2>Projects</h2>
+            <p>Filter by category, search by tool/database, or open any card for problem, role, and build details.</p>
+          </div>
+
+          <input
+            id="projectSearch"
+            type="search"
+            class="search-box"
+            placeholder="Search projects (Java, MySQL, Oracle, Clock...)"
+            aria-label="Search projects"
+          />
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Project Categories">
+          <button class="filter-tab active" data-filter="all" type="button">All Projects (7)</button>
+          <button class="filter-tab" data-filter="apps" type="button">Apps &amp; Interactive Tools (4)</button>
+          <button class="filter-tab" data-filter="systems" type="button">Systems, Games &amp; Market (3)</button>
+        </div>
+
+        <!-- Group 1 -->
+        <h3 id="groupAppsTitle" class="category-heading">Apps &amp; Interactive Tools</h3>
+        <div class="projects-grid">
+          <article class="project-card" data-category="apps" data-project="ethiocalendar">
+            <div class="card-top-row">
+              <span class="badge-pill badge-app">App / Web Tool</span>
+              <a href="https://gechcal.github.io/Ethio_calendar/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site ↗</a>
+            </div>
+            <h4>EthioCalendar</h4>
+            <p>Ethiopian calendar application with interactive date navigation, holidays, and app-style usability.</p>
+            <div class="role-note"><strong>Role:</strong> Solo Developer • <strong>Problem:</strong> Accessible Ethiopian date &amp; holiday tracking in an app layout.</div>
+            <div class="tech-pills">
+              <span>VS Code</span>
+              <span>App / PWA</span>
+              <span>Calendar</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="ethiocalendar">Full Details</button>
+              <a href="https://gechcal.github.io/Ethio_calendar/" target="_blank" rel="noopener noreferrer" class="btn-card-outline">Open ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="apps" data-project="calculator">
+            <div class="card-top-row">
+              <span class="badge-pill badge-app">App / Web Tool</span>
+              <a href="https://gechcal.github.io/mathcalcula/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site ↗</a>
+            </div>
+            <h4>Calculator</h4>
+            <p>Fast and clean calculation utility built for everyday mathematical operations in an app interface.</p>
+            <div class="role-note"><strong>Role:</strong> Solo Developer • <strong>Problem:</strong> Quick, distraction-free arithmetic on web and app screens.</div>
+            <div class="tech-pills">
+              <span>VS Code</span>
+              <span>App Tool</span>
+              <span>Math</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="calculator">Full Details</button>
+              <a href="https://gechcal.github.io/mathcalcula/" target="_blank" rel="noopener noreferrer" class="btn-card-outline">Open ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="apps" data-project="clock">
+            <div class="card-top-row">
+              <span class="badge-pill badge-app">App / Web Tool</span>
+              <a href="https://gechcal.github.io/DigitalClock/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site ↗</a>
+            </div>
+            <h4>Digital Clock</h4>
+            <p>Real-time digital clock application designed for crisp readability and responsive screen layouts.</p>
+            <div class="role-note"><strong>Role:</strong> Solo Developer • <strong>Problem:</strong> Clear live time display across desktop and mobile viewports.</div>
+            <div class="tech-pills">
+              <span>VS Code</span>
+              <span>App Tool</span>
+              <span>Real-Time UI</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="clock">Full Details</button>
+              <a href="https://gechcal.github.io/DigitalClock/" target="_blank" rel="noopener noreferrer" class="btn-card-outline">Open ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="apps" data-project="neonracing">
+            <div class="card-top-row">
+              <span class="badge-pill badge-game">Game / App</span>
+              <span class="card-status">App / Game Build</span>
+            </div>
+            <h4>Neon Racing Game</h4>
+            <p>High-contrast neon racing game and interactive app experience with responsive controls and speed flow.</p>
+            <div class="role-note"><strong>Role:</strong> Game &amp; App Developer • <strong>Problem:</strong> Engaging arcade racing gameplay packaged as an app experience.</div>
+            <div class="tech-pills">
+              <span>VS Code</span>
+              <span>Racing Game</span>
+              <span>App</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="neonracing">Full Details</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Group 2 -->
+        <h3 id="groupSystemsTitle" class="category-heading">Systems, Games &amp; Market Platforms</h3>
+        <div class="projects-grid">
+          <article class="project-card" data-category="systems" data-project="marketprice">
+            <div class="card-top-row">
+              <span class="badge-pill badge-sys">System &amp; Database</span>
+              <span class="card-status">Java NetBeans • MySQL • Oracle</span>
+            </div>
+            <h4>Local Market Price Information System</h4>
+            <p>Information system for organizing, storing, and tracking local market price data with structured relational database support.</p>
+            <div class="role-note"><strong>Role:</strong> System &amp; DB Developer • <strong>Problem:</strong> Fragmented local price tracking without structured storage.</div>
+            <div class="tech-pills">
+              <span>Java NetBeans</span>
+              <span>MySQL</span>
+              <span>Oracle</span>
+              <span>VS Code</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="marketprice">Full Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems" data-project="ludofriends">
+            <div class="card-top-row">
+              <span class="badge-pill badge-game">Interactive Game</span>
+              <span class="card-status">Game &amp; State Flow</span>
+            </div>
+            <h4>LudoFriends</h4>
+            <p>Interactive Ludo game project focused on turn-based gameplay, game rules, and engaging player flow.</p>
+            <div class="role-note"><strong>Role:</strong> Developer • <strong>Problem:</strong> Structured turn-based board rules and clear player state transitions.</div>
+            <div class="tech-pills">
+              <span>VS Code</span>
+              <span>Game Logic</span>
+              <span>Database</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="ludofriends">Full Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems" data-project="habeshamoder">
+            <div class="card-top-row">
+              <span class="badge-pill badge-market">Market Platform</span>
+              <span class="card-status">System &amp; DB</span>
+            </div>
+            <h4>HabeshaModer Market</h4>
+            <p>Market platform designed for modern and local commercial workflows with structured catalog and database backing.</p>
+            <div class="role-note"><strong>Role:</strong> System Designer &amp; Builder • <strong>Problem:</strong> Organizing local/modern market items and transaction/catalog records.</div>
+            <div class="tech-pills">
+              <span>VS Code</span>
+              <span>MySQL / Oracle</span>
+              <span>Market System</span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-open-modal="habeshamoder">Full Details</button>
+            </div>
+          </article>
+        </div>
+
+        <p id="noResultsMsg" class="no-results" hidden>No matching project found for that filter or search keyword.</p>
+      </div>
+    </section>
+
+    <!-- CV / Resume Summary & Final Readiness Section -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-kicker">CV / PROFILE SUMMARY</span>
+            <h2>Curriculum Vitae Overview &amp; Readiness</h2>
+            <p>A concise summary of academic background, technical stack, completed projects, and deployment readiness.</p>
+          </div>
+          <div class="contact-buttons">
+            <button id="printCvBtn" type="button" class="btn btn-primary">Print / Save as PDF</button>
+            <button id="copyCvTextBtn" type="button" class="btn btn-ghost">Copy CV Text</button>
+          </div>
+        </div>
+
+        <div class="resume-grid">
+          <article class="resume-card">
+            <h3>Identity &amp; Education</h3>
+            <ul class="resume-list">
+              <li><strong>Name:</strong> goytomwerkey</li>
+              <li><strong>Program:</strong> 3rd-Year Information Systems Student</li>
+              <li><strong>Institution:</strong> University of Gondar (Tewodros Campus)</li>
+            </ul>
+          </article>
+
+          <article class="resume-card">
+            <h3>Core Tools &amp; Databases</h3>
+            <ul class="resume-list">
+              <li><strong>Development IDE:</strong> Visual Studio Code, Java NetBeans</li>
+              <li><strong>Databases:</strong> MySQL, Oracle</li>
+              <li><strong>Domains:</strong> App-Converted Web Tools, Games, Market &amp; Information Systems</li>
+            </ul>
+          </article>
+
+          <article class="resume-card">
+            <h3>Selected Projects</h3>
+            <ul class="resume-list">
+              <li><strong>Apps &amp; Games:</strong> EthioCalendar, Calculator, Digital Clock, Neon Racing Game</li>
+              <li><strong>Systems &amp; Market:</strong> Local Market Price Information System, LudoFriends, HabeshaModer Market</li>
+            </ul>
+          </article>
+
+          <article class="resume-card">
+            <h3>Completion &amp; Hosting Checklist</h3>
+            <ul class="resume-list">
+              <li><strong>Responsive &amp; Interactive:</strong> Mobile/desktop layout, category &amp; search filters, project modal, Dark/Light theme toggle</li>
+              <li><strong>Publish Ready:</strong> Push <code>index.html</code>, <code>style.css</code>, <code>script.js</code>, and <code>profile.jpg</code> to GitHub and enable GitHub Pages or Netlify</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">GET IN TOUCH</span>
+          <h2>Contact &amp; Direct Inquiry</h2>
+          <p>
+            Connect via GitHub, Telegram, WhatsApp, phone, or send a message draft directly below.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-card">
+            <h3>Direct Channels</h3>
+            <p class="contact-muted">
+              Reach out directly by Telegram, WhatsApp, phone, or GitHub for project inquiries, collaboration, or portfolio reviews.
+            </p>
+            <ul class="contact-details-list">
+              <li>
+                <span>GitHub</span>
+                <a href="https://github.com/gechcal" target="_blank" rel="noopener noreferrer">github.com/gechcal ↗</a>
+              </li>
+              <li>
+                <span>Telegram</span>
+                <a href="https://t.me/gech9461" target="_blank" rel="noopener noreferrer">@gech9461 ↗</a>
+              </li>
+              <li>
+                <span>WhatsApp</span>
+                <a href="https://wa.me/251976941333" target="_blank" rel="noopener noreferrer">0976941333 (+251 976 941 333) ↗</a>
+              </li>
+              <li>
+                <span>Phone</span>
+                <a href="tel:0994616055">0994616055</a>
+              </li>
+              <li>
+                <span>Location</span>
+                <strong>Gondar, Ethiopia (Tewodros Campus)</strong>
+              </li>
+            </ul>
+            <div class="contact-buttons">
+              <a href="https://t.me/gech9461" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Telegram (@gech9461) ↗</a>
+              <a href="https://wa.me/251976941333" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">WhatsApp (0976941333) ↗</a>
+              <a href="https://github.com/gechcal" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Open GitHub ↗</a>
+              <a href="tel:0994616055" class="btn btn-ghost">Call 0994616055</a>
+              <button id="copyBioFooterBtn" type="button" class="btn btn-ghost">Copy Intro</button>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form-card">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="senderName" type="text" placeholder="Enter your name" required />
+            </div>
+            <div class="form-row">
+              <label for="senderEmail">Your Email or Phone</label>
+              <input id="senderEmail" name="senderEmail" type="text" placeholder="you@example.com or 09..." required />
+            </div>
+            <div class="form-row">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Write about a project, system, app, or question..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Prepare Email / Copy Message</button>
+              <button type="reset" class="btn btn-ghost">Clear</button>
+            </div>
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>goytomwerkey.dev</strong> — Information Systems &amp; Software Developer</span>
+      <span>3rd-Year IS Student • Tewodros Campus, University of Gondar</span>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="detailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-top">
+        <span id="modalBadge" class="badge-pill badge-app">Project</span>
+        <button id="modalClose" type="button" class="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="modalTitle">Project Name</h3>
+      <p id="modalSummary" class="modal-summary"></p>
+      <div class="modal-specs">
+        <div><strong>Problem Addressed:</strong> <span id="modalProblem"></span></div>
+        <div><strong>Role &amp; Delivery:</strong> <span id="modalRole"></span></div>
+        <div><strong>Category:</strong> <span id="modalGroup"></span></div>
+        <div><strong>Tools &amp; Technologies:</strong> <span id="modalTech"></span></div>
+        <div><strong>Key Highlights:</strong> <span id="modalHighlights"></span></div>
+      </div>
+      <div id="modalLinks" class="modal-footer-actions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBar" class="toast-bar" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
